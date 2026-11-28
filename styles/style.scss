@@ -603,7 +603,7 @@
             @extend %cover-base;
             @include size(400px);
             border-radius: 300px;
-            margin-right: 34px;
+            margin-right: 34px !important;
         }
     }
 

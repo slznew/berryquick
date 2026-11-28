@@ -37,10 +37,10 @@
     }
 
     %hide-scrollbar {
-        scrollbar-width: none;
-        -ms-overflow-style: none;
+        scrollbar-width: none !important;
+        -ms-overflow-style: none !important;
         &::-webkit-scrollbar {
-            display: none;
+            display: none !important;
         }
     }
 
@@ -651,10 +651,13 @@
             height: calc(100vh - 73px) !important;
             border-radius: 20px 0px 0px 0px !important;
             z-index: 999 !important;
-            padding: 40px !important;
+            padding: clamp(20px, 3vh, 40px) !important;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
 
             &-cover {
-                @include size(580px);
+                @include size(min(580px, 48vh));
                 margin-top: 0 !important;
                 border-radius: 20px !important;
                 border: transparent;
@@ -666,17 +669,18 @@
         &-player {
             &-controls {
                 display: flex;
-                gap: 70px;
+                justify-content: center;
+                gap: clamp(30px, 4vw, 70px);
             }
 
             &-title {
                 @extend %player-text-base;
-                @include font-style(('Onest', 'Onest SemiBold'), 600, 45px, $color-sweat-cream);
+                @include font-style(('Onest', 'Onest SemiBold'), 600, clamp(28px, 3.5vh, 45px), $color-sweat-cream);
             }
 
             &-artist {
                 @extend %player-text-base;
-                @include font-style(('Onest', 'Onest Medium'), 500, 34px, $color-blackberry-night);
+                @include font-style(('Onest', 'Onest Medium'), 500, clamp(20px, 2.5vh, 34px), $color-blackberry-night);
             }
         }
     }

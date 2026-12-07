@@ -512,10 +512,6 @@ body {
     justify-content: center !important;
     gap: 32px !important;
   }
-  .sidebar img {
-    height: 26px;
-    width: auto;
-  }
 }
 @media (orientation: portrait) {
   .sidebar-main {

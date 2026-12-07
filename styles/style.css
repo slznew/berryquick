@@ -502,17 +502,26 @@ body {
 @media (orientation: portrait) {
   .sidebar {
     flex-direction: row;
-    width: auto;
+    width: 100%;
     height: 50px;
     top: auto;
     right: 0;
+    left: 0;
+    padding: 0 16px;
+    border-radius: 0;
     justify-content: center !important;
+    gap: 32px !important;
+  }
+  .sidebar img {
+    height: 26px;
+    width: auto;
   }
 }
 @media (orientation: portrait) {
   .sidebar-main {
     flex-direction: row !important;
-    gap: 1.5rem !important;
+    width: auto !important;
+    gap: 32px !important;
   }
 }
 

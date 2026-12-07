@@ -34,6 +34,9 @@
         min-height: 100vh;
         padding-right: 0 !important;
         margin-right: 0 !important;
+        @media (orientation: portrait) {
+            margin-left: 0px;
+        }
     }
 
     %hide-scrollbar {
@@ -51,10 +54,12 @@
 
     %title-display {
         font-family: 'Onest', 'Onest Black';
-        font-size: 60px;
+        font-size: 70px;
         font-weight: 800;
         line-height: 1.2;
-        letter-spacing: -0.02em;
+        @media (orientation: portrait) {
+            font-size: 56px;
+        }
     }
 
     %round-btn {
@@ -87,14 +92,23 @@
         height: 86px;
         z-index: 1000;
         padding-left: 16px;
+        @media (orientation: portrait) {
+            border-radius: 0px 0px 0px 0px;
+            left: 0px;
+            height: 80px;
+            bottom: 50px;
+        }
     }
 
     %progress-bar-base {
         width: 100%;
-        height: 6px;
+        height: 4px;
         background-color: $color-sweat-cream;
         position: relative;
         cursor: pointer;
+        @media (orientation: portrait) {
+            height: 3px;
+        }
     }
     // #endregion
 
@@ -143,12 +157,19 @@
 
     .main-wrapper {
         @extend %page-wrapper;
-        margin-bottom: 90px !important;
+        margin-bottom: 180px !important;
+        @media (orientation: portrait) {
+            margin-bottom: 0px !important;
+        }
+        
     }
 
     .profile-wrapper {
         @extend %page-wrapper;
-        margin-bottom: 50px !important;
+        margin-bottom: 0px !important;
+        @media (orientation: portrait) {
+            margin-bottom: -50px !important;
+        }
     }
 
     .row {
@@ -157,18 +178,27 @@
         gap: 17px;
         margin-left: 0;
         margin-right: 0;
-
+        @media (orientation: portrait) {
+            padding-bottom: 14px;
+            gap: 10px;
+        }
         &-h {
             @include font-style(('Onest', 'SemiBold'), normal, 45px, $color-blackberry-night);
             margin-bottom: 0px !important;
             overflow-wrap: break-word;
             padding-left: 0;
             padding-right: 0;
+            @media (orientation: portrait) {
+                @include font-style(('Onest', 'SemiBold'), normal, 34px, $color-blackberry-night);
+            }
         }
     }
 
     .small-margin {
         margin-top: 34px !important;
+        @media (orientation: portrait) {
+            margin-top: 20px !important;
+        }
     }
 
     .without-margin {
@@ -177,6 +207,9 @@
 
     .with-margin {
         margin-top: 98px !important;
+        @media (orientation: portrait) {
+            margin-top: 68px !important;
+        }
     }
 
     .horizontal-row {
@@ -191,6 +224,12 @@
         padding-left: 4px;
         min-width: 0;
         -webkit-overflow-scrolling: touch;
+        @media (orientation: portrait) {
+            gap: 14px;
+            padding-top: 5px;
+            padding-bottom: 0.5rem;
+            padding-left: 1px;
+        }
     }
 
     .main-title {
@@ -199,6 +238,9 @@
         margin: 0px 0 34px 0;
         padding: 0;
         overflow-wrap: break-word;
+        @media (orientation: portrait) {
+            margin: 0px 0 14px 0;
+        }
     }
 
     .current-title {
@@ -216,12 +258,21 @@
         &-info {
             @include font-style(('Onest', 'Onest Medium'), 500, 34px, $color-blackberry-night);
             align-items: flex-end;
+            @media (orientation: portrait) {
+                @include font-style(('Onest', 'Onest Medium'), 500, 21px, $color-blackberry-night);
+            }
         }
 
         &-header {
             display: flex;
             align-items: flex-end;
             gap: 17px;
+            @media (orientation: portrait) {
+                gap: 5px;
+                flex-direction: column;
+                align-items: flex-start;
+                margin-left: 24px;
+            }
         }
     }
 
@@ -231,6 +282,14 @@
         align-items: flex-end;
         gap: 24px;
         flex-direction: row-reverse;
+        @media (orientation: portrait) {
+            gap: 5px;
+            word-break: break-all;
+            flex-direction: column;
+            margin-left: 24px;
+            margin-top: 0px !important;
+            margin-right: 24px;
+        }
     }
 
 // #endregion
@@ -239,10 +298,16 @@
 
     .extra-small {
         font-size: 12px;
+        @media (orientation: portrait) {
+            font-size: 9px;
+        }
     }
 
     .small {
         font-size: 16px;
+        @media (orientation: portrait) {
+            font-size: 12px;
+        }
     }
 
 // #endregion
@@ -261,25 +326,34 @@
         border: none;
         cursor: pointer;
         transition: opacity 0.2s ease;
-
         &:hover {
             opacity: 0.8;
         }
     }
 
     .back-btn {
-        width: 100px;
+        width: 128px;
+        height: 58px;
+        font-size: 21px !important;
+        @media (orientation: portrait) {
+            width: 110px;
+            height: 40px;
+            font-size: 16px !important;
+        }
     }
 
     .btn {
         flex: 1;
-        height: 48px;
+        height: 68px;
         border-radius: 12px;
-        font-size: 18px;
+        font-size: 34px;
         font-weight: 500;
         cursor: pointer;
         transition: all 0.2s ease;
-
+        @media (orientation: portrait) {
+            height: 48px;
+            font-size: 21px;
+        }
         &-primary {
             background-color: $color-cold-blueberry;
             color: $color-sweat-cream;
@@ -330,6 +404,9 @@
             margin-right: 0;
             margin-top: 46px;
             margin-bottom: 50px;
+            @media (orientation: portrait) {
+                gap: 16px;
+            }
         }
 
         &-item {
@@ -403,6 +480,20 @@
         bottom: 0;
         z-index: 100;
         box-shadow: 3px 0 4px 0 $color-blackberry-night;
+        @media (orientation: portrait) {
+            flex-direction: row;
+            width: auto;
+            height: 50px;
+            top: auto;
+            right: 0;
+            justify-content: center !important;
+        }
+        &-main {
+            @media (orientation: portrait) {
+                flex-direction: row !important;
+                gap: 1.5rem !important;
+            }
+        }
     }
 
 // #endregion
@@ -455,6 +546,11 @@
                 border-radius: 0px 0px 0px 20px;
                 height: 64px;
                 z-index: 1000;
+                @media (orientation: portrait) {
+                    height: 48px;
+                    border-radius: 0px 0px 0px 0px;
+                    left: 0;
+                }
 
                 input {
                     @include font-style(('Onest', 'Onest Medium'), 500, 34px, $color-blackberry-night);
@@ -465,11 +561,17 @@
                     &::placeholder {
                         color: $color-blackberry-night;
                     }
+                    @media (orientation: portrait) {
+                        @include font-style(('Onest', 'Onest Medium'), 500, 21px, $color-blackberry-night);
+                    }
                 }
             }
 
             &-btn {
                 margin-right: 22px;
+                @media (orientation: portrait) {
+                    margin-right: 22px;
+                }
             }
         }
 
@@ -585,6 +687,10 @@
         margin-top: 4px;
         min-width: 200px;
         max-width: 200px;
+        @media (orientation: portrait) {
+            min-width: 160px;
+            max-width: 160px;
+        }
     }
 
 // #endregion

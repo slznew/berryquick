@@ -181,7 +181,7 @@
         @extend %page-wrapper;
         margin-bottom: 280px !important;
         @media (orientation: portrait) {
-            padding-left: 15px;
+            padding-left: 10px;
             margin-bottom: $bottom-offset !important;
         }
     }

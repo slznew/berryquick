@@ -183,7 +183,7 @@ body {
 }
 @media (orientation: portrait) {
   .auth-wrapper {
-    padding-left: 15px;
+    padding-left: 10px;
     margin-bottom: 150px !important;
   }
 }

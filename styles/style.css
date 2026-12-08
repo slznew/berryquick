@@ -991,7 +991,7 @@ input {
 }
 @media (max-width: 1160px) {
   .full-screen-player {
-    padding: 24px 24px 70px 24px !important;
+    padding: 24px 24px 100px 24px !important;
     align-items: center;
   }
 }

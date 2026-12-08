@@ -84,6 +84,7 @@
 @media (orientation: portrait) {
   .bottom-progress-bar, .player-progress-bar {
     height: 3px;
+    width: 100vw;
   }
 }
 
@@ -366,6 +367,9 @@ body {
   .control-btn {
     height: 30px;
   }
+}
+.control-btn:hover {
+  opacity: 0.8;
 }
 
 @media (max-width: 499px) {
@@ -985,6 +989,12 @@ input {
   flex-direction: column;
   justify-content: space-between;
 }
+@media (max-width: 1160px) {
+  .full-screen-player {
+    padding: 24px 24px 70px 24px !important;
+    align-items: center;
+  }
+}
 .full-screen-player-cover {
   width: min(580px, 60vh);
   height: min(580px, 60vh);
@@ -994,32 +1004,96 @@ input {
   background-color: transparent;
   box-shadow: 0 0 5px 0 #221822;
 }
+@media (max-width: 1160px) {
+  .full-screen-player-cover {
+    width: min(360px, 60vh);
+    height: min(360px, 60vh);
+  }
+}
+.full-screen-player-info {
+  justify-content: space-between;
+  width: 100%;
+}
+@media (max-width: 1160px) {
+  .full-screen-player-info {
+    justify-content: center;
+    align-items: center !important;
+    flex-direction: column;
+  }
+}
+.full-screen-player-block {
+  display: flex;
+  flex-direction: row !important;
+  width: 100%;
+  justify-content: space-between;
+}
 .full-player-controls {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: clamp(45px, 5vw, 75px);
 }
-.full-player-controls img {
-  width: clamp(44px, 5.5vh, 64px);
-  height: clamp(44px, 5.5vh, 64px);
-}
 .full-player-title {
   font-family: "Onest", "Onest SemiBold";
   font-weight: 600;
-  font-size: clamp(34px, 4.5vh, 45px);
+  font-size: 45px;
   color: #FAF7F8;
+}
+@media (max-width: 1160px) {
+  .full-player-title {
+    font-family: "Onest", "Onest SemiBold";
+    font-weight: 600;
+    font-size: 21px;
+    color: #FAF7F8;
+  }
 }
 .full-player-artist {
   font-family: "Onest", "Onest Medium";
   font-weight: 500;
-  font-size: clamp(24px, 3.4vh, 34px);
-  color: #221822;
+  font-size: 34px;
+  color: #FAF7F8;
+}
+@media (max-width: 1160px) {
+  .full-player-artist {
+    font-family: "Onest", "Onest SemiBold";
+    font-weight: 600;
+    font-size: 16px;
+    color: #FAF7F8;
+  }
+}
+.full-btn {
+  min-height: 70px;
+}
+@media (max-width: 1160px) {
+  .full-btn {
+    min-height: 50px;
+  }
+}
+.full-img {
+  min-height: 70px;
+}
+@media (max-width: 1160px) {
+  .full-img {
+    min-height: 50px;
+  }
 }
 
 .player-progress-container {
   width: 100%;
   padding: -20px 65px -20px 65px;
+}
+@media (orientation: portrait) {
+  .player-progress-container {
+    padding: -20px 65px -20px 65px;
+  }
+}
+.player-progress-bar {
+  width: 100% !important;
+}
+@media (max-width: 1160px) {
+  .player-progress-bar {
+    width: 100% !important;
+  }
 }
 .player-progress-fill {
   height: 100%;
@@ -1027,6 +1101,14 @@ input {
   position: relative;
 }
 
+.bottom-progress-container {
+  height: 84px !important;
+}
+@media (orientation: portrait) {
+  .bottom-progress-container {
+    height: 78px !important;
+  }
+}
 .bottom-progress-container {
   padding-right: 250px;
 }
@@ -1036,6 +1118,12 @@ input {
   margin-right: 200px;
   right: 270px;
   left: 0px;
+}
+@media (orientation: portrait) {
+  .bottom-progress-bar {
+    right: 0px;
+    margin-left: -20px;
+  }
 }
 
 .full-bottom-player {

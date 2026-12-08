@@ -29,20 +29,23 @@
             <button type="submit" class="control-btn search-btn"><img src='./icons/search.svg' width="21px" height="22px"/></button>
         </form>
 		<div class="bottom-player full-screen-player d-flex flex-column justify-content-between p-4" onclick="this.classList.add('closing'); setTimeout(() => window.history.back(), 350);">
-			<div class="sidebar-main d-flex align-items-end justify-content-between w-100 mb-4">
-				<div class="sidebar-main d-flex align-items-end gap-4">
+			<div class="d-flex align-items-end justify-content-between w-100 mb-4">
+				<div class="full-screen-player-info d-flex align-items-end gap-4">
 					<img class="full-screen-player-cover" src='./images/dragonborn.svg'/>
-					<div>
-						<div class="full-player-title" onclick="event.stopPropagation; window.location.href = './album.html';">Dragonborn</div>
-            <div class="full-player-artist" onclick="event.stopPropagation; window.location.href = './artist.html';">Big Baby Tape</div>
+					<div class="full-screen-player-block">
+						<div>
+							<div class="full-player-title" onclick="event.stopPropagation; window.location.href = './album.html';">Dragonborn</div>
+							<div class="full-player-artist" onclick="event.stopPropagation; window.location.href = './artist.html';">Big Baby Tape</div>
+						</div>
+						<div class="player-actions d-flex align-items-center gap-3">
+							<span class="full-btn"><img class="full-img" src='./icons/big-heart.svg'/></span>
+							<span class="full-btn"><img class="full-img" src='./icons/rule.svg'/></span>
+						</div>
 					</div>
 				</div>
-				<div class="player-actions d-flex align-items-center gap-3">
-					<span class="control-btn"><img src='./icons/big-heart.svg' width="80px" height="70px"/></span>
-        			<span class="control-btn"><img src='./icons/rule.svg' width="76px" height="70px"/></span>
-				</div>
+				
 			</div>
-			<div class="player-progress-container w-100">
+			<div class="player-progress-container">
 				<div class="player-progress-bar">
 					<div class="player-progress-fill" style="width: 35%;">
 						<div class="player-progress-thumb"></div>
@@ -50,9 +53,9 @@
 				</div>
 			</div>
 			<div class="full-player-controls d-flex align-items-center justify-content-center">
-				<span class="control-btn"><img src='./icons/prev.svg' width="70px" height="70px"/></span>
-        		<span class="control-btn"><img src='./icons/play.svg' width="70px" height="70px"/></span>
-        		<span class="control-btn"><img src='./icons/next.svg' width="70px" height="70px"/></span>
+				<span class="full-btn"><img class="full-img" src='./icons/prev.svg'/></span>
+        		<span class="full-btn"><img class="full-img" src='./icons/play.svg'/></span>
+        		<span class="full-btn"><img class="full-img" src='./icons/next.svg'/></span>
 			</div>
 		</div>
 	</main>

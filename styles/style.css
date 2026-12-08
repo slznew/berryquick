@@ -175,7 +175,8 @@ body {
 }
 @media (orientation: portrait) {
   .main-wrapper {
-    margin-bottom: 0px !important;
+    padding-left: 24px;
+    margin-bottom: 130px;
   }
 }
 
@@ -259,6 +260,7 @@ body {
     padding-top: 5px;
     padding-bottom: 0.5rem;
     padding-left: 1px;
+    padding-right: 24px;
   }
 }
 
@@ -309,7 +311,6 @@ body {
     gap: 5px;
     flex-direction: column;
     align-items: flex-start;
-    margin-left: 24px;
   }
 }
 
@@ -435,7 +436,10 @@ body {
 }
 @media (orientation: portrait) {
   .point-list {
-    gap: 16px;
+    gap: 8px;
+    padding-bottom: 90px;
+    align-items: flex-end;
+    right: 0;
   }
 }
 .point-item {
@@ -445,42 +449,50 @@ body {
   background-color: #827380;
   border-radius: 16px 0 0 16px;
   padding-left: 24px;
-  padding-right: 14px;
+  padding-right: 22px;
   margin-right: 0;
   width: 100%;
   height: 73px;
 }
+@media (orientation: portrait) {
+  .point-item {
+    padding-left: 16px;
+    padding-right: 9px;
+    height: 55px;
+  }
+}
 .point-left {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 34px;
+}
+@media (orientation: portrait) {
+  .point-left {
+    gap: 10px;
+  }
 }
 .point-number {
-  font-size: 20px;
+  font-size: 21px;
   font-weight: 700;
   color: #1D70F7;
   -webkit-text-stroke: 0.5px #FAF7F8;
   min-width: 24px;
 }
+@media (orientation: portrait) {
+  .point-number {
+    font-size: 16px;
+    min-width: 19px;
+  }
+}
 .point-info {
   display: flex;
   flex-direction: column;
-  gap: 2px;
-}
-.point-title {
-  font-size: 20px;
-  font-weight: 700;
-  color: #221822;
-}
-.point-artist {
-  font-size: 20px;
-  font-weight: 600;
-  color: #666666;
+  gap: 1px;
 }
 .point-actions {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .sidebar {
@@ -531,7 +543,7 @@ body {
   transition: border-color 0.2s;
   border-color: #827380 !important;
   background-color: transparent !important;
-  border: solid 4px;
+  border: solid 3px;
   font-family: "Onest", "Onest Medium";
   font-weight: 500;
   font-size: 34px;
@@ -544,6 +556,13 @@ body {
 }
 .form-control::placeholder {
   color: #827380;
+}
+@media (orientation: portrait) {
+  .form-control {
+    height: 50px;
+    font-size: 21px;
+    border: solid 2px;
+  }
 }
 
 input {
@@ -605,15 +624,31 @@ input {
   justify-content: center;
   padding: 15px 140px;
 }
+@media (orientation: portrait) {
+  .auth-section {
+    padding: 15px 24px;
+  }
+}
 .auth-form {
   display: flex;
   flex-direction: column;
   gap: 24px;
 }
+@media (orientation: portrait) {
+  .auth-form {
+    gap: 10px;
+  }
+}
 .auth-actions {
   display: flex;
-  gap: 20px;
-  margin-top: 20px;
+  gap: 27px;
+  margin-top: 60px;
+}
+@media (orientation: portrait) {
+  .auth-actions {
+    gap: 11px;
+    margin-top: 40px;
+  }
 }
 
 .form-group {
@@ -621,11 +656,24 @@ input {
   flex-direction: column;
   gap: 7px;
 }
+@media (orientation: portrait) {
+  .form-group {
+    gap: 5px;
+  }
+}
 .form-group label {
   font-family: "Onest", "Onest Medium";
   font-weight: 500;
   font-size: 34px;
   color: #221822;
+}
+@media (orientation: portrait) {
+  .form-group label {
+    font-family: "Onest", "Onest Medium";
+    font-weight: 500;
+    font-size: 21px;
+    color: #221822;
+  }
 }
 
 .media-card {
@@ -633,11 +681,21 @@ input {
   aspect-ratio: 1/1;
   width: 100%;
 }
+@media (orientation: portrait) {
+  .media-card {
+    margin-bottom: 4px;
+  }
+}
 
 .big-media-card {
   margin-top: 3px;
   margin-bottom: 6px;
   margin-left: 3px;
+}
+@media (orientation: portrait) {
+  .big-media-card {
+    margin-bottom: 4px;
+  }
 }
 
 .line {
@@ -659,6 +717,14 @@ input {
   max-width: 70%;
   display: inline-block;
 }
+@media (orientation: portrait) {
+  .card-title {
+    font-family: "Onest", "Onest Regular";
+    font-weight: normal;
+    font-size: 16px;
+    color: #1D70F7;
+  }
+}
 .card-artist {
   font-family: "Onest", "Onest Light";
   font-weight: 300;
@@ -666,6 +732,14 @@ input {
   color: #827380;
   margin-top: -5px;
   overflow-wrap: break-word;
+}
+@media (orientation: portrait) {
+  .card-artist {
+    font-family: "Onest", "Onest Regular";
+    font-weight: normal;
+    font-size: 9px;
+    color: #827380;
+  }
 }
 .card-year {
   font-family: "Onest", "Onest Light";
@@ -675,9 +749,23 @@ input {
   margin-bottom: 0;
   padding-bottom: 0;
 }
+@media (orientation: portrait) {
+  .card-year {
+    font-family: "Onest", "Onest Light";
+    font-weight: 300;
+    font-size: 9px;
+    color: #221822;
+  }
+}
 .card-playlist {
   min-width: 250px;
   max-width: 250px;
+}
+@media (orientation: portrait) {
+  .card-playlist {
+    min-width: 250px;
+    max-width: 250px;
+  }
 }
 
 .grid-element {
@@ -692,6 +780,12 @@ input {
   width: 100%;
   -webkit-overflow-scrolling: touch;
   margin-bottom: 40px;
+}
+@media (orientation: portrait) {
+  .grid-element {
+    justify-content: center;
+    padding-right: 34px;
+  }
 }
 
 .row-item {
@@ -749,11 +843,27 @@ input {
   font-size: 21px;
   color: #FAF7F8;
 }
+@media (orientation: portrait) {
+  .player-title {
+    font-family: "Onest", "Onest Regular";
+    font-weight: normal;
+    font-size: 16px;
+    color: #FAF7F8;
+  }
+}
 .player-artist {
   font-family: "Onest", "Onest Regular";
   font-weight: normal;
   font-size: 16px;
-  color: #221822;
+  color: #FAF7F8;
+}
+@media (orientation: portrait) {
+  .player-artist {
+    font-family: "Onest", "Onest Regular";
+    font-weight: normal;
+    font-size: 9px;
+    color: #FAF7F8;
+  }
 }
 
 .full-screen-player {
@@ -834,6 +944,13 @@ input {
   height: 250px;
   position: relative;
   margin-top: -180px;
+}
+@media (orientation: portrait) {
+  .player-cover {
+    width: 60px;
+    height: 60px;
+    margin-top: 0px;
+  }
 }
 
 @keyframes fullSlideUp {

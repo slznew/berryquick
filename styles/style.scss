@@ -534,7 +534,7 @@
         }
     }
 
-// #endregion
+// #endregionA
 
 // #region БОКОВАЯ ПАНЕЛЬ
     .sidebar {
@@ -958,7 +958,7 @@
                 align-items: center;
                 gap: clamp(45px, 5vw, 75px);
                 @media (max-width: 1160px) {
-                    padding-top: 10vh;
+                    padding-top: 5vh;
                 }
             }
 

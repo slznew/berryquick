@@ -920,6 +920,7 @@
             justify-content: space-between;
             @media (max-width: 1160px) {
                 padding: 24px 24px 100px 24px !important;
+                justify-content: start !important;
                 align-items: center;
             }
             &-cover {
@@ -956,6 +957,9 @@
                 justify-content: center;
                 align-items: center;
                 gap: clamp(45px, 5vw, 75px);
+                @media (max-width: 1160px) {
+                    padding-top: 100px;
+                }
             }
 
             &-title {

@@ -992,6 +992,7 @@ input {
 @media (max-width: 1160px) {
   .full-screen-player {
     padding: 24px 24px 100px 24px !important;
+    justify-content: start !important;
     align-items: center;
   }
 }
@@ -1032,6 +1033,11 @@ input {
   justify-content: center;
   align-items: center;
   gap: clamp(45px, 5vw, 75px);
+}
+@media (max-width: 1160px) {
+  .full-player-controls {
+    padding-top: 100px;
+  }
 }
 .full-player-title {
   font-family: "Onest", "Onest SemiBold";

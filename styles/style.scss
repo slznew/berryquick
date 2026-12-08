@@ -1,3 +1,4 @@
+$enable-rfs: false;
 // #region НАСТРОЙКИ SCSS
 
     // #region ПЕРЕМЕННЫЕ
@@ -38,7 +39,7 @@
         margin-right: 0 !important;
         @media (orientation: portrait) {
             margin-left: 0px;
-            min-height: 0vh;
+            min-height: auto;
         }
     }
 
@@ -57,12 +58,10 @@
 
     %title-display {
         font-family: 'Onest', 'Onest Black';
-        font-size: 70px;
         font-weight: 800;
         line-height: 1.2;
-        @media (orientation: portrait) {
-            font-size: 56px;
-        }
+        word-break: break-all;
+        font-size: inherit;
     }
 
     %round-btn {
@@ -216,7 +215,9 @@
             margin-top: 68px !important;
         }
     }
-
+    h1 {
+        
+    }
     .horizontal-row {
         @extend %row-base;
         @extend %hide-scrollbar;
@@ -244,8 +245,10 @@
         margin: 0px 0 34px 0;
         padding: 0;
         overflow-wrap: break-word;
+        font-size: 70px;
         @media (orientation: portrait) {
             margin: 0px 0 14px 0;
+            font-size: 56px;
         }
     }
 
@@ -254,6 +257,10 @@
         padding-top: 0px;
         color: $color-cold-blueberry;
         margin: 0 0 0 0;
+        font-size: 56px;
+        @media (orientation: portrait) {
+            font-size: 45px !important;
+        }
     }
 
     .black-title {
@@ -289,9 +296,8 @@
         flex-direction: row-reverse;
         @media (orientation: portrait) {
             gap: 5px;
-            word-break: break-all;
+            text-wrap: break;
             flex-direction: column;
-            margin-left: 24px;
             margin-top: 0px !important;
             margin-right: 24px;
         }
@@ -323,6 +329,10 @@
         @extend %round-btn;
         border: transparent;
         display: inline-block;
+        height: 50px;
+        @media(orientation: portrait) {
+            height: 30px;
+        }
     }
 
     .action-btn {
@@ -411,6 +421,7 @@
             margin-bottom: 50px;
             padding-bottom: 0px !important;
             @media (orientation: portrait) {
+                margin-top: 20px;
                 gap: 8px;
                 align-items: flex-end;
                 margin-bottom: 0px;
@@ -767,11 +778,17 @@
         @extend %cover-base;
         @include size(400px);
         border-radius: 300px;
+        @media (orientation: portrait) {
+            @include size(280px);
+        }
         &-admin {
             @extend %cover-base;
             @include size(400px);
             border-radius: 300px;
             margin-right: 34px !important;
+            @media (orientation: portrait) {
+                @include size(280px);
+            }
         }
     }
 

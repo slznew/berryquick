@@ -246,19 +246,21 @@ body {
   flex-wrap: nowrap;
   overflow-x: auto;
   gap: 24px;
-  padding-top: 12px;
+  padding-top: 14px;
   padding-bottom: 1rem;
-  padding-left: 4px;
+  padding-left: 12px;
+  margin-left: -12px;
   min-width: 0;
   -webkit-overflow-scrolling: touch;
 }
 @media (orientation: portrait) {
   .horizontal-row {
     gap: 14px;
-    padding-top: 5px;
-    padding-bottom: 0.5rem;
-    padding-left: 1px;
+    padding-top: 12px;
+    padding-bottom: 0.75rem;
+    padding-left: 12px;
     padding-right: 24px;
+    margin-left: -12px;
   }
 }
 
@@ -358,11 +360,17 @@ body {
 .control-btn {
   border: transparent;
   display: inline-block;
-  height: 50px;
+  height: 40px;
 }
 @media (orientation: portrait) {
   .control-btn {
     height: 30px;
+  }
+}
+
+@media (max-width: 499px) {
+  .hide-btn {
+    display: none;
   }
 }
 
@@ -390,7 +398,21 @@ button {
 }
 
 .sidebar-img {
-  max-height: 30px;
+  max-height: 50px;
+}
+@media (orientation: portrait) {
+  .sidebar-img {
+    max-height: 30px;
+  }
+}
+
+.control-img {
+  height: 40px;
+}
+@media (orientation: portrait) {
+  .control-img {
+    height: 30px;
+  }
 }
 
 .back-btn {
@@ -518,6 +540,11 @@ button {
   display: flex;
   flex-direction: column;
   gap: 1px;
+}
+@media (orientation: portrait) {
+  .point-info {
+    gap: 0px;
+  }
 }
 .point-actions {
   display: flex;
@@ -884,15 +911,37 @@ input {
 .player-info-block {
   gap: 17px;
 }
+@media (orientation: portrait) {
+  .player-info-block {
+    gap: 7px;
+  }
+}
 .player-controls {
   display: flex;
-  gap: 12px;
+  gap: 16px;
+}
+@media (orientation: portrait) {
+  .player-controls {
+    gap: 10px;
+  }
 }
 .player-actions {
   gap: 12px;
 }
+@media (orientation: portrait) {
+  .player-actions {
+    gap: 10px;
+  }
+}
 .player-manage {
   gap: 40px;
+}
+@media (max-width: 499px) {
+  .player-manage {
+    margin-left: auto;
+    margin-right: 10px;
+    gap: 0;
+  }
 }
 .player-title {
   font-family: "Onest", "Onest Regular";

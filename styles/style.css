@@ -695,7 +695,7 @@ input {
 }
 @media (orientation: portrait) {
   .auth-section {
-    padding: 15px 24px;
+    padding: 0px 24px 0px 0px;
   }
 }
 .auth-form {

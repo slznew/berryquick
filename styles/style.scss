@@ -730,6 +730,7 @@
         @media(orientation: portrait) {
             justify-content: center;
             padding-right: 34px;
+            margin-bottom: 0px;
         }
     }
 
@@ -752,6 +753,9 @@
     .current-cover {
         @extend %cover-base;
         @include size(250px);
+        @media (orientation: portrait) {
+            @include size(200px);
+        }
     }
     .avatar {
         @extend %cover-base;

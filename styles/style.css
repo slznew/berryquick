@@ -785,6 +785,7 @@ input {
   .grid-element {
     justify-content: center;
     padding-right: 34px;
+    margin-bottom: 0px;
   }
 }
 
@@ -804,6 +805,12 @@ input {
 .current-cover {
   width: 250px;
   height: 250px;
+}
+@media (orientation: portrait) {
+  .current-cover {
+    width: 200px;
+    height: 200px;
+  }
 }
 
 .avatar {

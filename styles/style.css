@@ -9,6 +9,7 @@
 @media (orientation: portrait) {
   .profile-wrapper, .main-wrapper {
     margin-left: 0px;
+    min-height: 0vh;
   }
 }
 
@@ -171,12 +172,12 @@ body {
 }
 
 .main-wrapper {
-  margin-bottom: 180px !important;
+  margin-bottom: 280px !important;
 }
 @media (orientation: portrait) {
   .main-wrapper {
     padding-left: 24px;
-    margin-bottom: 130px;
+    margin-bottom: 150px !important;
   }
 }
 
@@ -185,7 +186,8 @@ body {
 }
 @media (orientation: portrait) {
   .profile-wrapper {
-    margin-bottom: -50px !important;
+    margin-bottom: 80px !important;
+    padding-left: 24px;
   }
 }
 
@@ -433,12 +435,14 @@ body {
   margin-right: 0;
   margin-top: 46px;
   margin-bottom: 50px;
+  padding-bottom: 0px !important;
 }
 @media (orientation: portrait) {
   .point-list {
     gap: 8px;
-    padding-bottom: 90px;
     align-items: flex-end;
+    margin-bottom: 0px;
+    padding-bottom: 0px !important;
     right: 0;
   }
 }
@@ -523,6 +527,7 @@ body {
     border-radius: 0;
     justify-content: center !important;
     gap: 32px !important;
+    z-index: 1100;
   }
 }
 @media (orientation: portrait) {

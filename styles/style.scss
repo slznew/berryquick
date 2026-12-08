@@ -11,7 +11,8 @@
     $font-main: 'Onest', sans-serif;
     $sidebar-offset: 141px;
     $player-offset: 111px;
-    $bottom-offset: 130px;
+    $bottom-offset: 150px;
+    $sidebar-bottom-offset: 80px;
     $card-shadow: 0 0 5px 0 $color-blackberry-night;
 
     $onest-weights: (
@@ -37,6 +38,7 @@
         margin-right: 0 !important;
         @media (orientation: portrait) {
             margin-left: 0px;
+            min-height: 0vh;
         }
     }
 
@@ -158,10 +160,10 @@
 
     .main-wrapper {
         @extend %page-wrapper;
-        margin-bottom: 180px !important;
+        margin-bottom: 280px !important;
         @media (orientation: portrait) {
             padding-left: 24px;
-            margin-bottom: $bottom-offset;
+            margin-bottom: $bottom-offset !important;
         }
         
     }
@@ -170,7 +172,8 @@
         @extend %page-wrapper;
         margin-bottom: 0px !important;
         @media (orientation: portrait) {
-            margin-bottom: -50px !important;
+            margin-bottom: $sidebar-bottom-offset !important;
+            padding-left: 24px;
         }
     }
 
@@ -406,10 +409,12 @@
             margin-right: 0;
             margin-top: 46px;
             margin-bottom: 50px;
+            padding-bottom: 0px !important;
             @media (orientation: portrait) {
                 gap: 8px;
-                padding-bottom: 90px;
                 align-items: flex-end;
+                margin-bottom: 0px;
+                padding-bottom: 0px !important;
                 right: 0;
             }
         }
@@ -495,6 +500,7 @@
             border-radius: 0;
             justify-content: center !important;
             gap: 32px !important;
+            z-index: 1100;
         }
 
         &-main {

@@ -175,15 +175,7 @@
             padding-left: 24px;
             margin-bottom: $bottom-offset !important;
         }
-    }
-
-    .auth-wrapper {
-        @extend %page-wrapper;
-        margin-bottom: 280px !important;
-        @media (orientation: portrait) {
-            padding-left: 10px;
-            margin-bottom: $bottom-offset !important;
-        }
+        
     }
 
     .profile-wrapper {
@@ -679,7 +671,7 @@
                 justify-content: center;
                 padding: 15px 140px;
                 @media(orientation: portrait) {
-                    padding: 0px 15px 0px 0px;
+                    padding: 0px 10px 0px 10px;
                 }
             }
 
